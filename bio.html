@@ -3,24 +3,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Me</title>
+    <title>About Me | Jana Eftimova</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<div class="navbar">
-    <a href="index.html">Home</a>
-    <a href="bio.html">About Me</a>
-    <a href="hobbies.html">Portfolio</a>
-    <a href="Travels.html">Travels</a>
-    <a href="contact.html">Contact</a>
-</div>
+<nav class="navbar">
+    <a class="brand" href="index.html">Jana Eftimova</a>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="bio.html" class="active">About Me</a>
+        <a href="hobbies.html">Portfolio</a>
+        <a href="Travels.html">Travels</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
 
-<div class="content">
+<div class="content alternate">
     <div class="section">
         <div class="text">
             <h2>General</h2>
-            <p>Hi! My name is Yana Eftimova, and I'm a dedicated student at FINKI with a passion for Game Design and 3D Animation. From a young age, I've been captivated by the world of 3D animation, inspired by watching Disney and Pixar movies and spending my days playing video games. I've always been curious about how these captivating creations are made, which led me to delve deeper into this industry.  Below, I've shared my experiences from two academies and my journey of growth:</p>
+            <p>Hi! My name is Jana Eftimova, and I'm a dedicated student at FINKI with a passion for Game Design and 3D Animation. From a young age, I've been captivated by the world of 3D animation, inspired by watching Disney and Pixar movies and spending my days playing video games. I've always been curious about how these captivating creations are made, which led me to delve deeper into this industry.  Below, I've shared my experiences from two academies and my journey of growth:</p>
         </div>
         <div class="image-container">
             <img src="img/me.jpg" alt="General">
@@ -36,13 +42,13 @@
         </div>
     </div>
 
-    <div class="section reversed">
-        <div class="image-container">
-            <img src="img/year2.jpg" alt="Year 2">
-        </div>
+    <div class="section">
         <div class="text">
             <h2>IThink Academy - Year 2</h2>
             <p>During the second year, our focus shifted towards preparing for a competition known as CodeFest, hosted in Ohrid. We were divided into several teams, and I was part of a team tasked with developing a website for communication purposes. Throughout this period, we delved deeper into web development techniques and honed our skills in photo editing using Photoshop. I took on the role of presenting for my team, and despite not winning, the experience was incredibly rewarding and enjoyable.</p>
+        </div>
+        <div class="image-container">
+            <img src="img/year2.jpg" alt="Year 2">
         </div>
     </div>
 
@@ -59,11 +65,11 @@
     <div class="section">
         <div class="text">
             <h2>M3DS Academy</h2>
-            <p>The year I spent at M3DS Academy was pivotal in nurturing my passion for Game Design and Animation. Enrolling in 2022, I sought to expand my skills and experiences, and the academy did not disappoint. Throughout the year, we extensively used Autodesk Maya, ZBrush, Substance Painter, and other essential applications. I engaged in various projects, which you can explore further by hovering over the photo and clicking "See More," directing you to my portfolio page.</p>
+            <p>The year I spent at M3DS Academy was pivotal in nurturing my passion for Game Design and Animation. Enrolling in 2022, I sought to expand my skills and experiences, and the academy did not disappoint. Throughout the year, we extensively used Autodesk Maya, ZBrush, Substance Painter, and other essential applications. I engaged in various projects, which you can explore in my portfolio.</p>
+            <a class="read-more" href="hobbies.html">See portfolio</a>
         </div>
-        <div class="image-container with-overlay">
+        <div class="image-container">
             <img src="img/m3ds.png" alt="M3DS Academy">
-            <a class="overlay" href="hobbies.html">See More</a>
         </div>
     </div>
 
@@ -73,7 +79,7 @@
             <p>Looking forward, my goal is to continue honing my skills in Game Design and Animation while pursuing my studies in computer science at FINKI. I aspire to explore advanced techniques in character modeling, animation rigging, and interactive storytelling. Additionally, I am enthusiastic about participating in industry events, collaborating with like-minded professionals, and contributing to innovative projects that push the boundaries of digital entertainment.</p>
         </div>
         <div class="image-container">
-            <img src="img/me2.jpg" alt="meme">
+            <img src="img/me2.jpg" alt="Me">
         </div>
     </div>
 </div>
